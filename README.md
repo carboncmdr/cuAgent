@@ -83,6 +83,6 @@ Kept here so the operational know-how does not disappear with the project:
 
 ## License & Attribution
 
-Copyright (c) 2026 xhqing and contributors. Licensed under the [MIT License](LICENSE.md).
+Copyright (c) 2026 carboncmdr and contributors. Licensed under the [MIT License](LICENSE.md).
 
-**Attribution:** If you derive from or redistribute this project, please retain the copyright notice and license file, and credit the source: [cuAgent](https://github.com/xhqing/cuAgent).
+**Attribution:** If you derive from or redistribute this project, please retain the copyright notice and license file, and credit the source: [cuAgent](https://github.com/carboncmdr/cuAgent).
